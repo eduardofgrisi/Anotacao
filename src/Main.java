@@ -15,7 +15,7 @@ public class Main {
 
         bloco.deletarAnotacao(2);
 
-        System.out.println("\n=== APÓS DELETAR ANOTAÇÃoO 2 ===");
+        System.out.println("\n=== APÓS DELETAR ANOTAÇÃoOo 2 ===");
         for (Anotacao a : bloco.listar()) {
             System.out.println(a.getId() + " | " + a.getData() + " | " + a.getTexto());
         }
